@@ -29,7 +29,7 @@ Dentro podras encontrar tu proyecto asignado al hacer clik en el te encontraras 
 
 - Para utilizar OpenVPN no es necesario crear una cuenta solo deberas descargar el cliente del sig enlace [OpenVPN](https://openvpn.net/client-connect-vpn-for-windows/).
 
-- Para configurar el OpenVPN deberas descargar tu archivo de configuracion del sig enlace [Configuracion](https://dev.satoritech.com.mx/vpn.html) y cargarlo en el apartado de archivo de configuracion dentro de VPN automaticamente se configurara la conexion [^3] como se muestra en la imagen [ejemplo](https://drive.google.com/file/d/15szHBh9kZA0gAN_kPg_ddIZpQz2tJw8p/view?usp=sharing)
+- Para configurar el OpenVPN deberas descargar tu archivo de configuracion del sig enlace [Configuracion](https://dev.satoritech.com.mx) y cargarlo en el apartado de archivo de configuracion dentro de VPN automaticamente se configurara la conexion [^3] como se muestra en la imagen [ejemplo](https://drive.google.com/file/d/15szHBh9kZA0gAN_kPg_ddIZpQz2tJw8p/view?usp=sharing)
 
 ### 1.4 Instalaciones generales requeridas
 
