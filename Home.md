@@ -1,6 +1,6 @@
 # Bienvenido a SatoriTech
 
-## Estos son los pasos a seguir para poder configurar tu primera asignacion de proyecto[^1]
+## Estos son los pasos a seguir para poder configurar tu primera asignacion de proyecto[^1].
 
 ### 1. Solicitando Accesos
 
