@@ -1,29 +1,29 @@
 # Bienvenido a SatoriTech
 
-## Estos son los pasos a seguir para poder configurar tu primera asignacion de proyecto [^1]
+## Estos son los pasos a seguir para poder configurar tu primera asignacion de proyecto[^1]
 
 ### 1. Solicitando Accesos
 
 - Solicita a tu lider de equipo la entrada al canal **Tickets soporte técnico**
 
-- Una vez dentro solicita al director general @Paco Carranza tu acceso a gitlab y al proyecto asignado por la/el encargad@ de planeacion (a continuacion un ejemplo), **este proceso podria tardar un poco ten paciencia** [^2]
+- Una vez dentro solicita al director general @Paco Carranza tu acceso a gitlab y al proyecto asignado por la/el encargad@ de planeacion (a continuacion un ejemplo), **este proceso podria tardar un poco ten paciencia**[^2]
     + > Hola @Paco Carranza , buenas tardes, podrias compartirme los accesos a gitlab, al proyecto X y la conexion VPN  - Ejemplo
 
-- Cuando los accesos sean confirmados debes dirigirte a [gitlab](https://git.dev.satoritech.com.mx/) e iniciar sesion con tu usuario y contraseña [^1]
+- Cuando los accesos sean confirmados debes dirigirte a [gitlab](https://git.dev.satoritech.com.mx/) e iniciar sesion con tu usuario y contraseña[^1]
 
 #### 1.1 Pasos dentro de [gitlab](https://git.dev.satoritech.com.mx/)
 
 **Al inicio gitlab te solicitara cambiar tu contraseña es importante que conserves la misma contraseña antes proporcionada (No debes ingresar una nueva o cambiarla)**
 
-Dentro podras encontrar tu proyecto asignado al hacer clik en el te encontraras una ventana como se muestra a continuacion en la imagen del enlace y deberas copiar el enlace para clonar el proyecto siguiendo los botones marcados en rojo [proyecto](https://drive.google.com/file/d/1SbQwFoXfgh0QDKa2toPK0f5p1EJ63rss/view?usp=sharing)
+Dentro podras encontrar tu proyecto asignado al hacer clik en el te encontraras una ventana como se muestra a continuacion en la imagen del enlace y deberas copiar el enlace para clonar el proyecto siguiendo los botones marcados en rojo ![proyecto](https://drive.google.com/file/d/1SbQwFoXfgh0QDKa2toPK0f5p1EJ63rss/view?usp=sharing)
 
 ### 1.2 Instalacion de  phpStorm 
 
-- Deberas crear una cuenta de estudiante con tu correo y contraseña [^1] en [phpStorm](https://www.jetbrains.com/shop/eform/students)
+- Deberas crear una cuenta de estudiante con tu correo y contraseña[^1] en [phpStorm](https://www.jetbrains.com/shop/eform/students)
 
 - Con tu cuenta ya creada y confirmada descarga el ide en el sig enlace [phpStorm](https://www.jetbrains.com/es-es/phpstorm/download/#section=windows) y realiza la instalacion (next,next...) y abre phpStorm
 
-- Inicia sesion dentro de phpStorm para activar tu ide con el usuraio y contraseña [^1]
+- Inicia sesion dentro de phpStorm para activar tu ide con el usuraio y contraseña[^1]
 
 ### 1.3 Instalacion y configuracion de OpenVPN
 
