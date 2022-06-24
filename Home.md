@@ -6,10 +6,10 @@
 
 - Solicita a tu lider de equipo la entrada al canal **Tickets soporte técnico**
 
-- Una vez dentro solicita al director general @Paco Carranza tu acceso a gitlab y al proyecto asignado por la/el encargad@ de planeacion (a continuacion un ejemplo), **este proceso podria tardar un poco ten paciencia**[^2]
+- Una vez dentro solicita al director general @Paco Carranza tu acceso a gitlab y al proyecto asignado por la/el encargad@ de planeacion (a continuacion un ejemplo), **este proceso podria tardar un poco ten paciencia**[^2].
     + > Hola @Paco Carranza , buenas tardes, podrias compartirme los accesos a gitlab, al proyecto X y la conexion VPN  - Ejemplo
 
-- Cuando los accesos sean confirmados debes dirigirte a [gitlab](https://git.dev.satoritech.com.mx/) e iniciar sesion con tu usuario y contraseña[^1]
+- Cuando los accesos sean confirmados debes dirigirte a [gitlab](https://git.dev.satoritech.com.mx/) e iniciar sesion con tu usuario y contraseña[^1].
 
 #### 1.1 Pasos dentro de [gitlab](https://git.dev.satoritech.com.mx/)
 
@@ -23,7 +23,7 @@ Dentro podras encontrar tu proyecto asignado al hacer clik en el te encontraras 
 
 - Con tu cuenta ya creada y confirmada descarga el ide en el sig enlace [phpStorm](https://www.jetbrains.com/es-es/phpstorm/download/#section=windows) y realiza la instalacion (next,next...) y abre phpStorm
 
-- Inicia sesion dentro de phpStorm para activar tu ide con el usuraio y contraseña[^1]
+- Inicia sesion dentro de phpStorm para activar tu ide con el usuraio y contraseña[^1].
 
 ### 1.3 Instalacion y configuracion de OpenVPN
 
