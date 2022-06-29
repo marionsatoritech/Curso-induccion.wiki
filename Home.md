@@ -3,14 +3,14 @@
 ## Estos son los pasos a seguir para poder configurar tu primera asignacion de proyecto[^1].
 
 ### 1. Solicitando Accesos
-
+<details>
 - Solicita a tu lider de equipo la entrada al canal **Tickets soporte técnico**
 
 - Una vez dentro solicita al director general @Paco Carranza tu acceso a gitlab y al proyecto asignado por la/el encargad@ de planeacion (a continuacion un ejemplo), **este proceso podria tardar un poco ten paciencia**[^2].
     + > Hola @Paco Carranza , buenas tardes, podrias compartirme los accesos a gitlab, al proyecto X y la conexion VPN  - Ejemplo
 
 - Cuando los accesos sean confirmados debes dirigirte a [gitlab](https://git.dev.satoritech.com.mx/) e iniciar sesion con tu usuario y contraseña[^1].
-
+</details>
 #### 1.1 Pasos dentro de [gitlab](https://git.dev.satoritech.com.mx/)
 
 **Al inicio gitlab te solicitara cambiar tu contraseña es importante que conserves la misma contraseña antes proporcionada (No debes ingresar una nueva o cambiarla)**
