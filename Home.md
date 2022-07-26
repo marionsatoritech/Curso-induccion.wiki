@@ -17,9 +17,8 @@
 
 **Al inicio gitlab te solicitara cambiar tu contraseña es importante que conserves la misma contraseña antes proporcionada (No debes ingresar una nueva o cambiarla)**
 
-Dentro podras encontrar tu proyecto asignado al hacer clik en el te encontraras una ventana como se muestra a continuacion en la imagen del enlace y deberas copiar el enlace para clonar el proyecto siguiendo los botones marcados en rojo ![Proyecto GitLab]( | width=100) 
+Dentro podras encontrar tu proyecto asignado al hacer clik en el te encontraras una ventana como se muestra a continuacion en la imagen del enlace y deberas copiar el enlace para clonar el proyecto siguiendo los botones marcados en rojo ![Proyecto GitLab](https://drive.google.com/file/d/1SbQwFoXfgh0QDKa2toPK0f5p1EJ63rss/view?usp=sharing)
 
-<img src="https://drive.google.com/file/d/1SbQwFoXfgh0QDKa2toPK0f5p1EJ63rss/view?usp=sharing" width="200" height="400" />
 
 ### 1.2 Instalacion de  phpStorm 
 
