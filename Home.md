@@ -1,8 +1,44 @@
 # Bienvenido a SatoriTech
 
+## Que hacer antes de entrar a SatoriTech
+
+## 1. Instalacion de paquetes
+<details>
+### 1.2 Instalacion y configuracion de Mattermost
+
+- Deberas descargar la aplicacion de [Mattermost](https://mattermost.com/apps/).
+- Una vez descargada acceder al siguiente servidor https://mattermost.dev.satoritech.com.mx con tu usuario generado
+   - usuario: <usuario>@gmail.com
+   - contraseña : *******
+
+
+### 1.3 Instalacion y configuracion de OpenVPN
+
+- Para utilizar OpenVPN no es necesario crear una cuenta solo deberas descargar el cliente del sig enlace [OpenVPN](https://openvpn.net/client-connect-vpn-for-windows/).
+
+- Para configurar el OpenVPN deberas descargar tu archivo de configuracion del sig enlace [Configuracion](https://dev.satoritech.com.mx/vpn.html) y cargarlo en el apartado de archivo de configuracion dentro de VPN automaticamente se configurara la conexion [^3] como se muestra en la imagen [ejemplo](https://drive.google.com/file/d/15szHBh9kZA0gAN_kPg_ddIZpQz2tJw8p/view?usp=sharing)
+
+### 1.4 Instalacion de  phpStorm 
+
+### Si eres estudiante de TECNM
+<details>
+- Deberas crear una cuenta de estudiante con tu correo y contraseña[^1] en [phpStorm](https://www.jetbrains.com/shop/eform/students)
+</details>
+
+### Solicitar tu cuenta al CEO
+
+<details>
+- Deberas crear una cuenta de estudiante con tu correo y contraseña[^1] en [phpStorm](https://www.jetbrains.com/shop/eform/students)
+</details>
+
+- Con tu cuenta ya creada y confirmada descarga el ide en el sig enlace [phpStorm](https://www.jetbrains.com/es-es/phpstorm/download/#section=windows) y realiza la instalacion (next,next...) y abre phpStorm
+
+- Inicia sesion dentro de phpStorm para activar tu ide con el usuraio y contraseña[^1].
+
+</deatils>
 ## Estos son los pasos a seguir para poder configurar tu primera asignacion de proyecto[^1].
 
-### 1. Solicitando Accesos
+### 2. Solicitando Accesos
 
 <details>
 - Solicita a tu lider de equipo la entrada al canal **Tickets soporte técnico**
@@ -19,20 +55,6 @@
 
 Dentro podras encontrar tu proyecto asignado al hacer clik en el te encontraras una ventana como se muestra a continuacion en la imagen del enlace y deberas copiar el enlace para clonar el proyecto siguiendo los botones marcados en rojo [Proyecto GitLab](https://drive.google.com/file/d/1SbQwFoXfgh0QDKa2toPK0f5p1EJ63rss/view?usp=sharing)
 
-
-### 1.2 Instalacion de  phpStorm 
-
-- Deberas crear una cuenta de estudiante con tu correo y contraseña[^1] en [phpStorm](https://www.jetbrains.com/shop/eform/students)
-
-- Con tu cuenta ya creada y confirmada descarga el ide en el sig enlace [phpStorm](https://www.jetbrains.com/es-es/phpstorm/download/#section=windows) y realiza la instalacion (next,next...) y abre phpStorm
-
-- Inicia sesion dentro de phpStorm para activar tu ide con el usuraio y contraseña[^1].
-
-### 1.3 Instalacion y configuracion de OpenVPN
-
-- Para utilizar OpenVPN no es necesario crear una cuenta solo deberas descargar el cliente del sig enlace [OpenVPN](https://openvpn.net/client-connect-vpn-for-windows/).
-
-- Para configurar el OpenVPN deberas descargar tu archivo de configuracion del sig enlace [Configuracion](https://dev.satoritech.com.mx/vpn.html) y cargarlo en el apartado de archivo de configuracion dentro de VPN automaticamente se configurara la conexion [^3] como se muestra en la imagen [ejemplo](https://drive.google.com/file/d/15szHBh9kZA0gAN_kPg_ddIZpQz2tJw8p/view?usp=sharing)
 
 ### 1.4 Instalaciones generales requeridas
 
