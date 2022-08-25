@@ -49,7 +49,7 @@
 
 - Con tu cuenta ya creada y confirmada descarga el ide en el sig enlace [phpStorm](https://www.jetbrains.com/es-es/phpstorm/download/#section=windows) y realiza la instalacion (next,next...) y abre phpStorm
 
-- Inicia sesion dentro de phpStorm para activar tu ide con el usuraio y contraseña [^1]..
+- Inicia sesion dentro de phpStorm para activar tu ide con el usuraio y contraseña [^1].
 
 ### 1.5 Instalaciones generales requeridas
 
@@ -60,6 +60,10 @@
 ### 1.6 Acceso a cursos
 
 - Deberas solicitar a tu reclutador la asignacion de tus primeros cursos mismos que se reportaran en [COURSES](https://courses.dev.satoritech.com.mx/), de igual forma de no tener accesso a esta solicita el mismo a tu reclutador.
+
+- Dentro de tu Google drive de la empresa en el apartado Shared with me (Compartidos) deberas encontrar el siguiente documento [Acceso a cursos](https://docs.google.com/document/d/1Z4D75leXyyHnDzbZ0R4YCfgQ4f_dlCFcd8Z_ok5hEn0/edit?usp=sharing), dentro encontraras las credenciales para las respectivas plataformas de cursos.
+
+- Recuerda reportar tu avances en la plataforma [COURSES](https://courses.dev.satoritech.com.mx/), de no tener los cursos asignados comunicate con tu reclutador o tu jefe de planeacion.
 
 ## Estos son los pasos a seguir para poder configurar tu primera asignacion de proyecto[^1].
 
