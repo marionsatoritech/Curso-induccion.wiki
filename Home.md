@@ -4,6 +4,7 @@
 
 ### 1. Instalacion de paquetes
 <details>
+
 ### 1.2 Instalacion y configuracion de Mattermost
 
 - Deberas descargar la aplicacion de [Mattermost](https://mattermost.com/apps/).
