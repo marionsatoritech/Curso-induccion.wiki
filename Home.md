@@ -1,8 +1,8 @@
 # Bienvenido a SatoriTech
 
-## Que hacer antes de entrar a SatoriTech
+## Primeros pasos
 
-## 1. Instalacion de paquetes
+### 1. Instalacion de paquetes
 <details>
 ### 1.2 Instalacion y configuracion de Mattermost
 
