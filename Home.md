@@ -11,13 +11,19 @@
 - Una vez descargada acceder al siguiente servidor https://mattermost.dev.satoritech.com.mx con tu usuario generado
    - usuario: <usuario>@gmail.com
    - contraseña : *******
-
+- Una vez dentro solicita a tu reclutador o tu encargado de planeacion que te agregue a los siguiente canales
+   - Registro
+   - Proyectos y avances
+   - Equipo WEB || Equipo Android || Equipo IOS
+   - Tickets soporte Tecnico **Importante**
 
 ### 1.3 Instalacion y configuracion de OpenVPN
 
 - Para utilizar OpenVPN no es necesario crear una cuenta solo deberas descargar el cliente del sig enlace [OpenVPN](https://openvpn.net/client-connect-vpn-for-windows/).
 
 - Para configurar el OpenVPN deberas descargar tu archivo de configuracion del sig enlace [Configuracion](https://dev.satoritech.com.mx/vpn.html) y cargarlo en el apartado de archivo de configuracion dentro de VPN automaticamente se configurara la conexion [^3] como se muestra en la imagen [ejemplo](https://drive.google.com/file/d/15szHBh9kZA0gAN_kPg_ddIZpQz2tJw8p/view?usp=sharing)
+
+- En caso de no poder descargar tu archivo de configuracion dirigirse al canal de **Tickets soporte Tecnico** y solicitar asistencia al CEO
 
 ### 1.4 Instalacion de  phpStorm 
 
